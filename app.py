@@ -1,5 +1,5 @@
-# Keep app.py inside the shop_data folder, then:
-#   pip install streamlit pandas xgboost
+# Keep app.py in the same folder as the CSV files, then:
+#   pip install streamlit pandas numpy xgboost scikit-learn
 #   streamlit run app.py
 import numpy as np, pandas as pd, streamlit as st
 from xgboost import XGBRegressor
@@ -12,6 +12,13 @@ def read(name, dates):
     return pd.read_csv(name, parse_dates=dates)
 
 FEATS = ["pid", "lag1", "lag7", "avg28", "dow", "month_start", "festival"]
+
+@st.cache_resource
+def train_model(x, y):
+    model = XGBRegressor(n_estimators=300, max_depth=5, learning_rate=0.03,
+                         random_state=42, n_jobs=1)
+    model.fit(x, y)
+    return model
 
 @st.cache_data
 def run(review_days):
@@ -30,13 +37,12 @@ def run(review_days):
     df["lag1"], df["lag7"] = g.shift(1), g.shift(7)
     df["avg28"] = g.transform(lambda s: s.shift(1).rolling(28).mean())
     df["pid"] = df["product"].map(names.index)
-    df["dow"] = df.date.dt.dayofweek
+    df["dow"] = df.date.dt.day_of_week
     df["month_start"] = (df.date.dt.day <= 7).astype(int)
     df["festival"] = df.date.isin(fest).astype(int)
     df = df.merge(out.assign(stockout=1), on=["date", "product"], how="left")
     train = df[df.stockout.isna()].dropna(subset=["avg28"])
-    model = XGBRegressor(n_estimators=300, max_depth=5, learning_rate=0.03, random_state=42)
-    model.fit(train[FEATS], train.qty)
+    model = train_model(train[FEATS], train.qty)
     resid = (train.qty - model.predict(train[FEATS])).groupby(train["product"]).std()
 
     rows, future = [], {}
