@@ -1,0 +1,41 @@
+product_id,product,category,unit,selling_price,cost_price,shelf_life_days,delivery_days
+P001,Ponni Rice 5kg,Grains,bag,340.0,305.0,180,3
+P002,Idli Rice 1kg,Grains,kg,52.0,45.0,180,3
+P003,Wheat Atta 1kg,Grains,pack,62.0,54.0,120,3
+P004,Rava 500g,Grains,pack,35.0,28.0,90,3
+P005,Ragi Flour 500g,Grains,pack,40.0,32.0,90,3
+P006,Toor Dal 1kg,Pulses,kg,165.0,148.0,180,3
+P007,Urad Dal 1kg,Pulses,kg,150.0,134.0,180,3
+P008,Moong Dal 500g,Pulses,pack,70.0,60.0,180,3
+P009,Chana Dal 500g,Pulses,pack,60.0,51.0,180,3
+P010,Sunflower Oil 1L,Oils,pouch,145.0,134.0,180,2
+P011,Groundnut Oil 1L,Oils,bottle,210.0,190.0,180,2
+P012,Gingelly Oil 500ml,Oils,bottle,215.0,190.0,180,2
+P013,Sugar 1kg,Essentials,kg,46.0,41.0,365,2
+P014,Jaggery 500g,Essentials,pack,45.0,36.0,90,3
+P015,Salt 1kg,Essentials,pack,28.0,22.0,365,3
+P016,Turmeric Powder 100g,Spices,pack,35.0,27.0,240,4
+P017,Chilli Powder 100g,Spices,pack,42.0,33.0,240,4
+P018,Sambar Powder 100g,Spices,pack,55.0,44.0,180,4
+P019,Tamarind 500g,Spices,pack,110.0,92.0,240,4
+P020,Coffee Powder 200g,Beverages,pack,130.0,112.0,180,4
+P021,Tea Powder 250g,Beverages,pack,120.0,102.0,240,4
+P022,Milk 500ml,Dairy,pouch,22.0,20.0,2,1
+P023,Curd 500ml,Dairy,pouch,35.0,30.0,4,1
+P024,Paneer 200g,Dairy,pack,95.0,80.0,7,2
+P025,Ghee 200ml,Dairy,bottle,160.0,140.0,180,3
+P026,Bread 400g,Bakery,pack,45.0,37.0,4,1
+P027,Bun Pack,Bakery,pack,30.0,23.0,3,1
+P028,Eggs,Fresh,piece,7.0,5.8,14,2
+P029,Tomato 1kg,Vegetables,kg,40.0,30.0,5,1
+P030,Onion 1kg,Vegetables,kg,45.0,36.0,21,1
+P031,Potato 1kg,Vegetables,kg,38.0,30.0,21,1
+P032,Coconut,Vegetables,piece,30.0,23.0,20,2
+P033,Banana 1 dozen,Fruits,dozen,60.0,45.0,4,1
+P034,Marie Biscuit,Snacks,pack,30.0,26.0,180,3
+P035,Mixture 200g,Snacks,pack,60.0,47.0,45,3
+P036,Instant Noodles,Snacks,pack,14.0,12.0,240,3
+P037,Soft Drink 750ml,Beverages,bottle,40.0,34.0,120,3
+P038,Bath Soap,Personal Care,piece,38.0,32.0,720,5
+P039,Detergent 1kg,Household,pack,115.0,98.0,720,5
+P040,Agarbatti,Pooja,pack,25.0,18.0,720,5

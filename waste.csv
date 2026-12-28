@@ -1,0 +1,679 @@
+date,product,quantity,loss_value,reason
+2025-01-04,Bun Pack,12,276.0,expired
+2025-01-05,Curd 500ml,13,390.0,expired
+2025-01-08,Milk 500ml,7,140.0,expired
+2025-01-08,Paneer 200g,4,320.0,expired
+2025-01-08,Bun Pack,6,138.0,expired
+2025-01-09,Bread 400g,4,148.0,expired
+2025-01-10,Bun Pack,1,23.0,expired
+2025-01-10,Banana 1 dozen,1,45.0,expired
+2025-01-11,Bread 400g,2,74.0,expired
+2025-01-12,Curd 500ml,2,60.0,expired
+2025-01-12,Bun Pack,1,23.0,expired
+2025-01-13,Bread 400g,22,814.0,expired
+2025-01-14,Curd 500ml,3,90.0,expired
+2025-01-18,Milk 500ml,9,180.0,expired
+2025-01-18,Bread 400g,16,592.0,expired
+2025-01-19,Banana 1 dozen,9,405.0,expired
+2025-01-21,Milk 500ml,25,500.0,expired
+2025-01-21,Bun Pack,1,23.0,expired
+2025-01-22,Bun Pack,5,115.0,expired
+2025-01-22,Banana 1 dozen,3,135.0,expired
+2025-01-23,Bun Pack,1,23.0,expired
+2025-01-25,Milk 500ml,21,420.0,expired
+2025-01-26,Tomato 1kg,10,300.0,expired
+2025-01-26,Banana 1 dozen,2,90.0,expired
+2025-01-27,Curd 500ml,8,240.0,expired
+2025-01-27,Bread 400g,13,481.0,expired
+2025-01-29,Curd 500ml,1,30.0,expired
+2025-01-29,Paneer 200g,2,160.0,expired
+2025-01-29,Bun Pack,1,23.0,expired
+2025-01-30,Milk 500ml,1,20.0,expired
+2025-01-31,Banana 1 dozen,1,45.0,expired
+2025-02-01,Curd 500ml,16,480.0,expired
+2025-02-02,Banana 1 dozen,7,315.0,expired
+2025-02-03,Bun Pack,3,69.0,expired
+2025-02-03,Tomato 1kg,5,150.0,expired
+2025-02-04,Banana 1 dozen,3,135.0,expired
+2025-02-06,Milk 500ml,32,640.0,expired
+2025-02-06,Bun Pack,2,46.0,expired
+2025-02-07,Bread 400g,7,259.0,expired
+2025-02-09,Milk 500ml,16,320.0,expired
+2025-02-10,Milk 500ml,3,60.0,expired
+2025-02-11,Curd 500ml,6,180.0,expired
+2025-02-11,Banana 1 dozen,6,270.0,expired
+2025-02-13,Curd 500ml,1,30.0,expired
+2025-02-14,Tomato 1kg,8,240.0,expired
+2025-02-15,Milk 500ml,1,20.0,expired
+2025-02-17,Bun Pack,1,23.0,expired
+2025-02-18,Curd 500ml,25,750.0,expired
+2025-02-18,Tomato 1kg,5,150.0,expired
+2025-02-19,Paneer 200g,2,160.0,expired
+2025-02-19,Bun Pack,4,92.0,expired
+2025-02-20,Milk 500ml,10,200.0,expired
+2025-02-20,Curd 500ml,2,60.0,expired
+2025-02-20,Bread 400g,4,148.0,expired
+2025-02-20,Bun Pack,4,92.0,expired
+2025-02-20,Banana 1 dozen,2,90.0,expired
+2025-02-21,Milk 500ml,9,180.0,expired
+2025-02-21,Tomato 1kg,4,120.0,expired
+2025-02-22,Bread 400g,29,1073.0,expired
+2025-02-25,Tomato 1kg,9,270.0,expired
+2025-02-25,Banana 1 dozen,1,45.0,expired
+2025-02-27,Milk 500ml,25,500.0,expired
+2025-02-27,Bread 400g,15,555.0,expired
+2025-02-28,Curd 500ml,31,930.0,expired
+2025-02-28,Bun Pack,4,92.0,expired
+2025-03-01,Milk 500ml,5,100.0,expired
+2025-03-01,Bun Pack,7,161.0,expired
+2025-03-02,Milk 500ml,21,420.0,expired
+2025-03-02,Bun Pack,4,92.0,expired
+2025-03-02,Banana 1 dozen,6,270.0,expired
+2025-03-05,Curd 500ml,13,390.0,expired
+2025-03-07,Curd 500ml,8,240.0,expired
+2025-03-08,Milk 500ml,31,620.0,expired
+2025-03-09,Bun Pack,2,46.0,expired
+2025-03-10,Bun Pack,3,69.0,expired
+2025-03-10,Banana 1 dozen,3,135.0,expired
+2025-03-12,Curd 500ml,16,480.0,expired
+2025-03-12,Bread 400g,1,37.0,expired
+2025-03-12,Banana 1 dozen,4,180.0,expired
+2025-03-13,Milk 500ml,37,740.0,expired
+2025-03-14,Bread 400g,4,148.0,expired
+2025-03-17,Bread 400g,12,444.0,expired
+2025-03-18,Milk 500ml,34,680.0,expired
+2025-03-20,Milk 500ml,24,480.0,expired
+2025-03-21,Curd 500ml,4,120.0,expired
+2025-03-22,Bread 400g,7,259.0,expired
+2025-03-23,Curd 500ml,14,420.0,expired
+2025-03-23,Bun Pack,2,46.0,expired
+2025-03-23,Banana 1 dozen,9,405.0,expired
+2025-03-25,Milk 500ml,28,560.0,expired
+2025-03-26,Milk 500ml,3,60.0,expired
+2025-03-28,Curd 500ml,26,780.0,expired
+2025-03-29,Milk 500ml,55,1100.0,expired
+2025-03-29,Tomato 1kg,18,540.0,expired
+2025-03-30,Bread 400g,4,148.0,expired
+2025-03-30,Bun Pack,1,23.0,expired
+2025-03-30,Banana 1 dozen,4,180.0,expired
+2025-04-02,Bun Pack,4,92.0,expired
+2025-04-03,Bun Pack,9,207.0,expired
+2025-04-04,Bread 400g,2,74.0,expired
+2025-04-05,Paneer 200g,3,240.0,expired
+2025-04-06,Bun Pack,3,69.0,expired
+2025-04-07,Bun Pack,10,230.0,expired
+2025-04-09,Milk 500ml,10,200.0,expired
+2025-04-09,Paneer 200g,1,80.0,expired
+2025-04-09,Bread 400g,6,222.0,expired
+2025-04-09,Banana 1 dozen,5,225.0,expired
+2025-04-10,Curd 500ml,20,600.0,expired
+2025-04-12,Milk 500ml,4,80.0,expired
+2025-04-12,Banana 1 dozen,6,270.0,expired
+2025-04-13,Milk 500ml,18,360.0,expired
+2025-04-16,Milk 500ml,8,160.0,expired
+2025-04-16,Bread 400g,23,851.0,expired
+2025-04-18,Milk 500ml,11,220.0,expired
+2025-04-18,Bun Pack,15,345.0,expired
+2025-04-20,Milk 500ml,8,160.0,expired
+2025-04-20,Curd 500ml,8,240.0,expired
+2025-04-21,Milk 500ml,9,180.0,expired
+2025-04-21,Tomato 1kg,6,180.0,expired
+2025-04-22,Bun Pack,9,207.0,expired
+2025-04-23,Milk 500ml,7,140.0,expired
+2025-04-25,Milk 500ml,7,140.0,expired
+2025-04-26,Banana 1 dozen,7,315.0,expired
+2025-04-27,Curd 500ml,8,240.0,expired
+2025-04-27,Bread 400g,10,370.0,expired
+2025-04-28,Bun Pack,2,46.0,expired
+2025-05-01,Milk 500ml,22,440.0,expired
+2025-05-01,Curd 500ml,3,90.0,expired
+2025-05-01,Banana 1 dozen,11,495.0,expired
+2025-05-02,Milk 500ml,10,200.0,expired
+2025-05-02,Bread 400g,15,555.0,expired
+2025-05-02,Bun Pack,6,138.0,expired
+2025-05-03,Bun Pack,5,115.0,expired
+2025-05-04,Milk 500ml,2,40.0,expired
+2025-05-04,Tomato 1kg,17,510.0,expired
+2025-05-05,Milk 500ml,5,100.0,expired
+2025-05-06,Banana 1 dozen,2,90.0,expired
+2025-05-07,Bread 400g,2,74.0,expired
+2025-05-08,Milk 500ml,35,700.0,expired
+2025-05-10,Bread 400g,1,37.0,expired
+2025-05-11,Milk 500ml,22,440.0,expired
+2025-05-11,Bun Pack,4,92.0,expired
+2025-05-11,Tomato 1kg,25,750.0,expired
+2025-05-12,Bread 400g,11,407.0,expired
+2025-05-13,Bun Pack,1,23.0,expired
+2025-05-14,Milk 500ml,28,560.0,expired
+2025-05-15,Milk 500ml,28,560.0,expired
+2025-05-15,Curd 500ml,16,480.0,expired
+2025-05-15,Bun Pack,2,46.0,expired
+2025-05-16,Paneer 200g,3,240.0,expired
+2025-05-17,Curd 500ml,16,480.0,expired
+2025-05-17,Banana 1 dozen,4,180.0,expired
+2025-05-19,Banana 1 dozen,7,315.0,expired
+2025-05-20,Bun Pack,8,184.0,expired
+2025-05-21,Milk 500ml,12,240.0,expired
+2025-05-21,Bun Pack,1,23.0,expired
+2025-05-22,Milk 500ml,11,220.0,expired
+2025-05-22,Tomato 1kg,1,30.0,expired
+2025-05-23,Curd 500ml,19,570.0,expired
+2025-05-23,Bread 400g,11,407.0,expired
+2025-05-26,Milk 500ml,27,540.0,expired
+2025-05-26,Tomato 1kg,11,330.0,expired
+2025-05-28,Banana 1 dozen,2,90.0,expired
+2025-05-29,Milk 500ml,18,360.0,expired
+2025-05-30,Milk 500ml,17,340.0,expired
+2025-05-30,Paneer 200g,2,160.0,expired
+2025-05-30,Tomato 1kg,6,180.0,expired
+2025-05-31,Bun Pack,9,207.0,expired
+2025-06-02,Milk 500ml,1,20.0,expired
+2025-06-02,Tomato 1kg,21,630.0,expired
+2025-06-02,Banana 1 dozen,5,225.0,expired
+2025-06-04,Bun Pack,6,138.0,expired
+2025-06-05,Milk 500ml,25,500.0,expired
+2025-06-05,Curd 500ml,3,90.0,expired
+2025-06-07,Banana 1 dozen,9,405.0,expired
+2025-06-08,Milk 500ml,1,20.0,expired
+2025-06-08,Paneer 200g,1,80.0,expired
+2025-06-08,Tomato 1kg,23,690.0,expired
+2025-06-11,Bread 400g,13,481.0,expired
+2025-06-12,Milk 500ml,18,360.0,expired
+2025-06-12,Banana 1 dozen,8,360.0,expired
+2025-06-13,Tomato 1kg,22,660.0,expired
+2025-06-14,Bread 400g,2,74.0,expired
+2025-06-16,Bread 400g,4,148.0,expired
+2025-06-17,Banana 1 dozen,1,45.0,expired
+2025-06-18,Milk 500ml,21,420.0,expired
+2025-06-19,Milk 500ml,36,720.0,expired
+2025-06-19,Tomato 1kg,10,300.0,expired
+2025-06-20,Curd 500ml,20,600.0,expired
+2025-06-22,Milk 500ml,40,800.0,expired
+2025-06-22,Curd 500ml,8,240.0,expired
+2025-06-22,Bun Pack,6,138.0,expired
+2025-06-22,Tomato 1kg,24,720.0,expired
+2025-06-22,Banana 1 dozen,4,180.0,expired
+2025-06-24,Bun Pack,12,276.0,expired
+2025-06-25,Milk 500ml,36,720.0,expired
+2025-06-26,Milk 500ml,15,300.0,expired
+2025-06-27,Milk 500ml,18,360.0,expired
+2025-06-27,Banana 1 dozen,4,180.0,expired
+2025-06-28,Bread 400g,9,333.0,expired
+2025-06-28,Tomato 1kg,16,480.0,expired
+2025-07-01,Milk 500ml,16,320.0,expired
+2025-07-02,Milk 500ml,5,100.0,expired
+2025-07-02,Bun Pack,2,46.0,expired
+2025-07-03,Bread 400g,11,407.0,expired
+2025-07-04,Curd 500ml,5,150.0,expired
+2025-07-04,Tomato 1kg,25,750.0,expired
+2025-07-04,Banana 1 dozen,2,90.0,expired
+2025-07-05,Bun Pack,7,161.0,expired
+2025-07-06,Milk 500ml,13,260.0,expired
+2025-07-06,Bun Pack,1,23.0,expired
+2025-07-07,Banana 1 dozen,13,585.0,expired
+2025-07-08,Tomato 1kg,7,210.0,expired
+2025-07-09,Bun Pack,5,115.0,expired
+2025-07-10,Milk 500ml,18,360.0,expired
+2025-07-10,Bun Pack,4,92.0,expired
+2025-07-12,Tomato 1kg,19,570.0,expired
+2025-07-12,Banana 1 dozen,1,45.0,expired
+2025-07-14,Bread 400g,15,555.0,expired
+2025-07-14,Bun Pack,7,161.0,expired
+2025-07-16,Milk 500ml,30,600.0,expired
+2025-07-16,Curd 500ml,6,180.0,expired
+2025-07-17,Milk 500ml,13,260.0,expired
+2025-07-17,Banana 1 dozen,11,495.0,expired
+2025-07-18,Bun Pack,5,115.0,expired
+2025-07-18,Tomato 1kg,20,600.0,expired
+2025-07-19,Milk 500ml,8,160.0,expired
+2025-07-19,Bread 400g,8,296.0,expired
+2025-07-19,Bun Pack,7,161.0,expired
+2025-07-22,Milk 500ml,4,80.0,expired
+2025-07-22,Curd 500ml,6,180.0,expired
+2025-07-23,Milk 500ml,4,80.0,expired
+2025-07-24,Milk 500ml,20,400.0,expired
+2025-07-24,Bread 400g,13,481.0,expired
+2025-07-24,Bun Pack,3,69.0,expired
+2025-07-24,Tomato 1kg,6,180.0,expired
+2025-07-25,Curd 500ml,13,390.0,expired
+2025-07-25,Bun Pack,12,276.0,expired
+2025-07-26,Milk 500ml,20,400.0,expired
+2025-07-27,Milk 500ml,17,340.0,expired
+2025-07-30,Bun Pack,2,46.0,expired
+2025-07-31,Milk 500ml,31,620.0,expired
+2025-07-31,Bread 400g,11,407.0,expired
+2025-07-31,Bun Pack,8,184.0,expired
+2025-07-31,Tomato 1kg,29,870.0,expired
+2025-08-01,Paneer 200g,4,320.0,expired
+2025-08-06,Milk 500ml,25,500.0,expired
+2025-08-06,Tomato 1kg,8,240.0,expired
+2025-08-07,Milk 500ml,14,280.0,expired
+2025-08-08,Curd 500ml,14,420.0,expired
+2025-08-09,Tomato 1kg,8,240.0,expired
+2025-08-10,Milk 500ml,52,1040.0,expired
+2025-08-11,Curd 500ml,16,480.0,expired
+2025-08-11,Banana 1 dozen,7,315.0,expired
+2025-08-12,Bun Pack,2,46.0,expired
+2025-08-13,Milk 500ml,23,460.0,expired
+2025-08-14,Bun Pack,12,276.0,expired
+2025-08-15,Bread 400g,4,148.0,expired
+2025-08-16,Banana 1 dozen,2,90.0,expired
+2025-08-20,Curd 500ml,19,570.0,expired
+2025-08-21,Bun Pack,1,23.0,expired
+2025-08-21,Banana 1 dozen,8,360.0,expired
+2025-08-22,Bun Pack,2,46.0,expired
+2025-08-23,Bun Pack,1,23.0,expired
+2025-08-24,Milk 500ml,17,340.0,expired
+2025-08-27,Curd 500ml,13,390.0,expired
+2025-08-28,Bun Pack,8,184.0,expired
+2025-08-30,Bun Pack,5,115.0,expired
+2025-09-03,Curd 500ml,37,1110.0,expired
+2025-09-03,Bread 400g,3,111.0,expired
+2025-09-03,Banana 1 dozen,2,90.0,expired
+2025-09-05,Milk 500ml,1,20.0,expired
+2025-09-05,Tomato 1kg,19,570.0,expired
+2025-09-05,Banana 1 dozen,4,180.0,expired
+2025-09-07,Bun Pack,3,69.0,expired
+2025-09-08,Bun Pack,7,161.0,expired
+2025-09-10,Milk 500ml,9,180.0,expired
+2025-09-11,Bun Pack,2,46.0,expired
+2025-09-12,Curd 500ml,13,390.0,expired
+2025-09-12,Bun Pack,5,115.0,expired
+2025-09-13,Milk 500ml,65,1300.0,expired
+2025-09-15,Bun Pack,1,23.0,expired
+2025-09-16,Bun Pack,4,92.0,expired
+2025-09-17,Curd 500ml,5,150.0,expired
+2025-09-17,Bun Pack,12,276.0,expired
+2025-09-18,Milk 500ml,44,880.0,expired
+2025-09-19,Bread 400g,9,333.0,expired
+2025-09-19,Banana 1 dozen,3,135.0,expired
+2025-09-21,Bun Pack,5,115.0,expired
+2025-09-22,Milk 500ml,9,180.0,expired
+2025-09-22,Curd 500ml,18,540.0,expired
+2025-09-23,Milk 500ml,30,600.0,expired
+2025-09-26,Milk 500ml,5,100.0,expired
+2025-09-26,Banana 1 dozen,2,90.0,expired
+2025-09-27,Curd 500ml,1,30.0,expired
+2025-09-27,Bun Pack,2,46.0,expired
+2025-09-28,Banana 1 dozen,6,270.0,expired
+2025-09-29,Curd 500ml,26,780.0,expired
+2025-09-30,Bread 400g,7,259.0,expired
+2025-10-01,Milk 500ml,7,140.0,expired
+2025-10-04,Milk 500ml,32,640.0,expired
+2025-10-04,Tomato 1kg,5,150.0,expired
+2025-10-05,Bread 400g,6,222.0,expired
+2025-10-08,Curd 500ml,3,90.0,expired
+2025-10-09,Bun Pack,1,23.0,expired
+2025-10-10,Curd 500ml,1,30.0,expired
+2025-10-10,Bread 400g,5,185.0,expired
+2025-10-11,Banana 1 dozen,7,315.0,expired
+2025-10-13,Bun Pack,6,138.0,expired
+2025-10-14,Bun Pack,6,138.0,expired
+2025-10-14,Banana 1 dozen,4,180.0,expired
+2025-10-15,Curd 500ml,1,30.0,expired
+2025-10-16,Banana 1 dozen,11,495.0,expired
+2025-10-17,Bread 400g,13,481.0,expired
+2025-10-17,Tomato 1kg,13,390.0,expired
+2025-10-18,Milk 500ml,1,20.0,expired
+2025-10-18,Bun Pack,8,184.0,expired
+2025-10-19,Milk 500ml,14,280.0,expired
+2025-10-22,Bun Pack,3,69.0,expired
+2025-10-23,Milk 500ml,14,280.0,expired
+2025-10-24,Bread 400g,8,296.0,expired
+2025-10-24,Tomato 1kg,11,330.0,expired
+2025-10-25,Bun Pack,1,23.0,expired
+2025-10-26,Bread 400g,2,74.0,expired
+2025-10-26,Bun Pack,11,253.0,expired
+2025-10-27,Curd 500ml,6,180.0,expired
+2025-10-27,Tomato 1kg,3,90.0,expired
+2025-10-28,Milk 500ml,18,360.0,expired
+2025-10-30,Curd 500ml,3,90.0,expired
+2025-10-30,Bun Pack,1,23.0,expired
+2025-10-30,Tomato 1kg,10,300.0,expired
+2025-11-01,Curd 500ml,7,210.0,expired
+2025-11-01,Bun Pack,11,253.0,expired
+2025-11-02,Milk 500ml,15,300.0,expired
+2025-11-02,Banana 1 dozen,5,225.0,expired
+2025-11-03,Bun Pack,10,230.0,expired
+2025-11-03,Tomato 1kg,1,30.0,expired
+2025-11-05,Milk 500ml,29,580.0,expired
+2025-11-06,Curd 500ml,16,480.0,expired
+2025-11-06,Tomato 1kg,23,690.0,expired
+2025-11-07,Banana 1 dozen,7,315.0,expired
+2025-11-08,Curd 500ml,14,420.0,expired
+2025-11-09,Milk 500ml,20,400.0,expired
+2025-11-10,Bread 400g,2,74.0,expired
+2025-11-11,Bun Pack,1,23.0,expired
+2025-11-12,Milk 500ml,34,680.0,expired
+2025-11-12,Bun Pack,7,161.0,expired
+2025-11-13,Curd 500ml,1,30.0,expired
+2025-11-13,Bun Pack,4,92.0,expired
+2025-11-13,Tomato 1kg,37,1110.0,expired
+2025-11-13,Banana 1 dozen,8,360.0,expired
+2025-11-15,Curd 500ml,28,840.0,expired
+2025-11-16,Milk 500ml,24,480.0,expired
+2025-11-17,Milk 500ml,9,180.0,expired
+2025-11-19,Tomato 1kg,25,750.0,expired
+2025-11-20,Curd 500ml,10,300.0,expired
+2025-11-20,Bun Pack,6,138.0,expired
+2025-11-21,Bread 400g,15,555.0,expired
+2025-11-21,Banana 1 dozen,3,135.0,expired
+2025-11-22,Milk 500ml,24,480.0,expired
+2025-11-23,Curd 500ml,5,150.0,expired
+2025-11-25,Paneer 200g,5,400.0,expired
+2025-11-25,Tomato 1kg,35,1050.0,expired
+2025-11-26,Bread 400g,4,148.0,expired
+2025-11-27,Milk 500ml,1,20.0,expired
+2025-11-28,Milk 500ml,4,80.0,expired
+2025-11-28,Banana 1 dozen,4,180.0,expired
+2025-11-29,Milk 500ml,12,240.0,expired
+2025-11-30,Milk 500ml,45,900.0,expired
+2025-12-01,Bun Pack,1,23.0,expired
+2025-12-01,Tomato 1kg,16,480.0,expired
+2025-12-03,Milk 500ml,15,300.0,expired
+2025-12-03,Bun Pack,6,138.0,expired
+2025-12-03,Banana 1 dozen,7,315.0,expired
+2025-12-04,Bread 400g,15,555.0,expired
+2025-12-05,Bun Pack,10,230.0,expired
+2025-12-05,Banana 1 dozen,8,360.0,expired
+2025-12-06,Milk 500ml,1,20.0,expired
+2025-12-08,Tomato 1kg,8,240.0,expired
+2025-12-09,Milk 500ml,37,740.0,expired
+2025-12-09,Bread 400g,11,407.0,expired
+2025-12-10,Curd 500ml,23,690.0,expired
+2025-12-10,Bun Pack,4,92.0,expired
+2025-12-12,Milk 500ml,35,700.0,expired
+2025-12-14,Paneer 200g,4,320.0,expired
+2025-12-14,Tomato 1kg,13,390.0,expired
+2025-12-15,Bun Pack,2,46.0,expired
+2025-12-16,Bun Pack,8,184.0,expired
+2025-12-16,Banana 1 dozen,3,135.0,expired
+2025-12-18,Milk 500ml,2,40.0,expired
+2025-12-20,Curd 500ml,3,90.0,expired
+2025-12-20,Bun Pack,13,299.0,expired
+2025-12-21,Bread 400g,2,74.0,expired
+2025-12-23,Bread 400g,2,74.0,expired
+2025-12-25,Curd 500ml,19,570.0,expired
+2025-12-26,Bun Pack,1,23.0,expired
+2025-12-28,Milk 500ml,3,60.0,expired
+2025-12-30,Bun Pack,1,23.0,expired
+2025-12-31,Milk 500ml,28,560.0,expired
+2026-01-01,Bread 400g,26,962.0,expired
+2026-01-01,Bun Pack,3,69.0,expired
+2026-01-03,Milk 500ml,32,640.0,expired
+2026-01-03,Tomato 1kg,6,180.0,expired
+2026-01-06,Bread 400g,15,555.0,expired
+2026-01-07,Tomato 1kg,10,300.0,expired
+2026-01-09,Curd 500ml,1,30.0,expired
+2026-01-10,Bun Pack,10,230.0,expired
+2026-01-13,Bread 400g,5,185.0,expired
+2026-01-18,Milk 500ml,24,480.0,expired
+2026-01-18,Curd 500ml,4,120.0,expired
+2026-01-18,Bread 400g,4,148.0,expired
+2026-01-19,Bun Pack,2,46.0,expired
+2026-01-20,Bread 400g,10,370.0,expired
+2026-01-22,Milk 500ml,2,40.0,expired
+2026-01-22,Banana 1 dozen,1,45.0,expired
+2026-01-23,Milk 500ml,13,260.0,expired
+2026-01-23,Curd 500ml,5,150.0,expired
+2026-01-23,Bread 400g,7,259.0,expired
+2026-01-24,Milk 500ml,1,20.0,expired
+2026-01-24,Bun Pack,1,23.0,expired
+2026-01-25,Milk 500ml,16,320.0,expired
+2026-01-25,Curd 500ml,10,300.0,expired
+2026-01-25,Bread 400g,6,222.0,expired
+2026-01-25,Bun Pack,4,92.0,expired
+2026-01-25,Tomato 1kg,8,240.0,expired
+2026-01-25,Banana 1 dozen,5,225.0,expired
+2026-01-26,Milk 500ml,3,60.0,expired
+2026-01-27,Banana 1 dozen,8,360.0,expired
+2026-01-29,Milk 500ml,9,180.0,expired
+2026-01-30,Milk 500ml,8,160.0,expired
+2026-01-30,Bun Pack,2,46.0,expired
+2026-02-01,Curd 500ml,2,60.0,expired
+2026-02-01,Tomato 1kg,11,330.0,expired
+2026-02-01,Banana 1 dozen,8,360.0,expired
+2026-02-04,Tomato 1kg,3,90.0,expired
+2026-02-05,Bun Pack,7,161.0,expired
+2026-02-07,Tomato 1kg,8,240.0,expired
+2026-02-09,Bread 400g,3,111.0,expired
+2026-02-10,Tomato 1kg,6,180.0,expired
+2026-02-11,Bread 400g,8,296.0,expired
+2026-02-11,Banana 1 dozen,3,135.0,expired
+2026-02-12,Milk 500ml,35,700.0,expired
+2026-02-13,Bun Pack,1,23.0,expired
+2026-02-13,Tomato 1kg,4,120.0,expired
+2026-02-13,Banana 1 dozen,5,225.0,expired
+2026-02-14,Bread 400g,21,777.0,expired
+2026-02-14,Bun Pack,7,161.0,expired
+2026-02-15,Curd 500ml,20,600.0,expired
+2026-02-16,Milk 500ml,6,120.0,expired
+2026-02-16,Banana 1 dozen,3,135.0,expired
+2026-02-17,Milk 500ml,1,20.0,expired
+2026-02-17,Curd 500ml,8,240.0,expired
+2026-02-17,Tomato 1kg,1,30.0,expired
+2026-02-18,Banana 1 dozen,12,540.0,expired
+2026-02-20,Milk 500ml,30,600.0,expired
+2026-02-20,Tomato 1kg,3,90.0,expired
+2026-02-21,Milk 500ml,33,660.0,expired
+2026-02-25,Bread 400g,3,111.0,expired
+2026-02-25,Banana 1 dozen,3,135.0,expired
+2026-02-27,Milk 500ml,24,480.0,expired
+2026-02-27,Bread 400g,7,259.0,expired
+2026-02-27,Bun Pack,1,23.0,expired
+2026-02-28,Curd 500ml,6,180.0,expired
+2026-03-02,Curd 500ml,10,300.0,expired
+2026-03-05,Tomato 1kg,8,240.0,expired
+2026-03-06,Banana 1 dozen,11,495.0,expired
+2026-03-07,Milk 500ml,19,380.0,expired
+2026-03-08,Milk 500ml,9,180.0,expired
+2026-03-08,Tomato 1kg,21,630.0,expired
+2026-03-10,Bun Pack,2,46.0,expired
+2026-03-12,Milk 500ml,53,1060.0,expired
+2026-03-12,Bread 400g,1,37.0,expired
+2026-03-14,Bread 400g,5,185.0,expired
+2026-03-14,Tomato 1kg,5,150.0,expired
+2026-03-14,Banana 1 dozen,6,270.0,expired
+2026-03-16,Milk 500ml,22,440.0,expired
+2026-03-17,Curd 500ml,10,300.0,expired
+2026-03-17,Bun Pack,3,69.0,expired
+2026-03-21,Milk 500ml,1,20.0,expired
+2026-03-21,Bread 400g,11,407.0,expired
+2026-03-21,Bun Pack,3,69.0,expired
+2026-03-24,Curd 500ml,7,210.0,expired
+2026-03-25,Bun Pack,2,46.0,expired
+2026-03-26,Bread 400g,3,111.0,expired
+2026-03-26,Banana 1 dozen,2,90.0,expired
+2026-03-27,Curd 500ml,42,1260.0,expired
+2026-03-29,Paneer 200g,7,560.0,expired
+2026-03-29,Banana 1 dozen,8,360.0,expired
+2026-04-01,Bread 400g,16,592.0,expired
+2026-04-03,Curd 500ml,14,420.0,expired
+2026-04-03,Bun Pack,4,92.0,expired
+2026-04-04,Milk 500ml,22,440.0,expired
+2026-04-08,Milk 500ml,29,580.0,expired
+2026-04-08,Tomato 1kg,14,420.0,expired
+2026-04-08,Banana 1 dozen,6,270.0,expired
+2026-04-10,Curd 500ml,18,540.0,expired
+2026-04-10,Bun Pack,3,69.0,expired
+2026-04-11,Milk 500ml,17,340.0,expired
+2026-04-14,Tomato 1kg,18,540.0,expired
+2026-04-15,Bun Pack,2,46.0,expired
+2026-04-18,Milk 500ml,7,140.0,expired
+2026-04-18,Banana 1 dozen,1,45.0,expired
+2026-04-19,Curd 500ml,10,300.0,expired
+2026-04-19,Bread 400g,6,222.0,expired
+2026-04-21,Bun Pack,2,46.0,expired
+2026-04-23,Milk 500ml,25,500.0,expired
+2026-04-23,Bun Pack,8,184.0,expired
+2026-04-24,Milk 500ml,6,120.0,expired
+2026-04-24,Bread 400g,9,333.0,expired
+2026-04-28,Bun Pack,11,253.0,expired
+2026-05-02,Bread 400g,19,703.0,expired
+2026-05-02,Bun Pack,5,115.0,expired
+2026-05-03,Milk 500ml,38,760.0,expired
+2026-05-13,Milk 500ml,13,260.0,expired
+2026-05-15,Milk 500ml,1,20.0,expired
+2026-05-15,Curd 500ml,6,180.0,expired
+2026-05-15,Bread 400g,8,296.0,expired
+2026-05-16,Milk 500ml,33,660.0,expired
+2026-05-16,Banana 1 dozen,5,225.0,expired
+2026-05-18,Bun Pack,6,138.0,expired
+2026-05-19,Milk 500ml,21,420.0,expired
+2026-05-19,Tomato 1kg,2,60.0,expired
+2026-05-20,Milk 500ml,24,480.0,expired
+2026-05-23,Bun Pack,8,184.0,expired
+2026-05-24,Milk 500ml,14,280.0,expired
+2026-05-24,Banana 1 dozen,4,180.0,expired
+2026-05-27,Bun Pack,3,69.0,expired
+2026-05-28,Bun Pack,12,276.0,expired
+2026-05-29,Milk 500ml,11,220.0,expired
+2026-05-29,Tomato 1kg,7,210.0,expired
+2026-05-31,Curd 500ml,10,300.0,expired
+2026-06-03,Curd 500ml,8,240.0,expired
+2026-06-05,Milk 500ml,25,500.0,expired
+2026-06-06,Banana 1 dozen,1,45.0,expired
+2026-06-07,Tomato 1kg,13,390.0,expired
+2026-06-11,Bun Pack,1,23.0,expired
+2026-06-11,Tomato 1kg,14,420.0,expired
+2026-06-12,Bun Pack,3,69.0,expired
+2026-06-13,Bread 400g,16,592.0,expired
+2026-06-14,Tomato 1kg,10,300.0,expired
+2026-06-17,Bun Pack,9,207.0,expired
+2026-06-17,Tomato 1kg,11,330.0,expired
+2026-06-18,Milk 500ml,3,60.0,expired
+2026-06-18,Bun Pack,3,69.0,expired
+2026-06-20,Milk 500ml,9,180.0,expired
+2026-06-20,Tomato 1kg,12,360.0,expired
+2026-06-21,Milk 500ml,44,880.0,expired
+2026-06-21,Banana 1 dozen,3,135.0,expired
+2026-06-24,Tomato 1kg,8,240.0,expired
+2026-06-25,Bun Pack,1,23.0,expired
+2026-06-26,Bread 400g,9,333.0,expired
+2026-06-27,Tomato 1kg,19,570.0,expired
+2026-06-28,Milk 500ml,1,20.0,expired
+2026-07-01,Milk 500ml,13,260.0,expired
+2026-07-01,Banana 1 dozen,7,315.0,expired
+2026-07-04,Tomato 1kg,4,120.0,expired
+2026-07-05,Bread 400g,7,259.0,expired
+2026-07-07,Bread 400g,3,111.0,expired
+2026-07-07,Tomato 1kg,11,330.0,expired
+2026-07-08,Bun Pack,6,138.0,expired
+2026-07-10,Milk 500ml,4,80.0,expired
+2026-07-10,Bun Pack,1,23.0,expired
+2026-07-10,Tomato 1kg,23,690.0,expired
+2026-07-11,Milk 500ml,13,260.0,expired
+2026-07-12,Milk 500ml,11,220.0,expired
+2026-07-12,Bread 400g,3,111.0,expired
+2026-07-12,Bun Pack,2,46.0,expired
+2026-07-13,Milk 500ml,2,40.0,expired
+2026-07-14,Paneer 200g,4,320.0,expired
+2026-07-15,Curd 500ml,19,570.0,expired
+2026-07-15,Bun Pack,5,115.0,expired
+2026-07-16,Milk 500ml,16,320.0,expired
+2026-07-16,Tomato 1kg,12,360.0,expired
+2026-07-18,Milk 500ml,4,80.0,expired
+2026-07-19,Bun Pack,11,253.0,expired
+2026-07-20,Banana 1 dozen,2,90.0,expired
+2026-07-22,Milk 500ml,14,280.0,expired
+2026-07-23,Bread 400g,5,185.0,expired
+2026-07-23,Bun Pack,1,23.0,expired
+2026-07-23,Tomato 1kg,23,690.0,expired
+2026-07-24,Curd 500ml,6,180.0,expired
+2026-07-25,Milk 500ml,52,1040.0,expired
+2026-07-26,Bread 400g,5,185.0,expired
+2026-07-26,Bun Pack,1,23.0,expired
+2026-07-27,Bun Pack,7,161.0,expired
+2026-07-29,Milk 500ml,15,300.0,expired
+2026-07-29,Bread 400g,3,111.0,expired
+2026-07-29,Tomato 1kg,33,990.0,expired
+2026-08-01,Milk 500ml,4,80.0,expired
+2026-08-02,Curd 500ml,13,390.0,expired
+2026-08-02,Bread 400g,5,185.0,expired
+2026-08-04,Bread 400g,1,37.0,expired
+2026-08-07,Bun Pack,8,184.0,expired
+2026-08-08,Bun Pack,1,23.0,expired
+2026-08-09,Bun Pack,11,253.0,expired
+2026-08-15,Bun Pack,2,46.0,expired
+2026-08-15,Tomato 1kg,3,90.0,expired
+2026-08-16,Bun Pack,9,207.0,expired
+2026-08-17,Milk 500ml,21,420.0,expired
+2026-08-23,Milk 500ml,12,240.0,expired
+2026-08-23,Bread 400g,7,259.0,expired
+2026-08-23,Banana 1 dozen,13,585.0,expired
+2026-08-26,Milk 500ml,28,560.0,expired
+2026-08-28,Curd 500ml,13,390.0,expired
+2026-08-28,Bread 400g,1,37.0,expired
+2026-08-29,Bun Pack,6,138.0,expired
+2026-08-31,Bread 400g,5,185.0,expired
+2026-08-31,Bun Pack,2,46.0,expired
+2026-09-05,Curd 500ml,2,60.0,expired
+2026-09-06,Tomato 1kg,8,240.0,expired
+2026-09-08,Milk 500ml,11,220.0,expired
+2026-09-12,Bread 400g,9,333.0,expired
+2026-09-12,Bun Pack,5,115.0,expired
+2026-09-17,Milk 500ml,5,100.0,expired
+2026-09-19,Milk 500ml,8,160.0,expired
+2026-09-19,Curd 500ml,11,330.0,expired
+2026-09-19,Bread 400g,6,222.0,expired
+2026-09-19,Banana 1 dozen,1,45.0,expired
+2026-09-20,Banana 1 dozen,3,135.0,expired
+2026-09-25,Milk 500ml,9,180.0,expired
+2026-09-26,Bread 400g,11,407.0,expired
+2026-09-28,Bread 400g,12,444.0,expired
+2026-09-28,Tomato 1kg,2,60.0,expired
+2026-09-29,Milk 500ml,3,60.0,expired
+2026-09-30,Bun Pack,2,46.0,expired
+2026-10-03,Bun Pack,2,46.0,expired
+2026-10-04,Curd 500ml,4,120.0,expired
+2026-10-04,Bun Pack,1,23.0,expired
+2026-10-06,Curd 500ml,3,90.0,expired
+2026-10-07,Bun Pack,2,46.0,expired
+2026-10-07,Tomato 1kg,21,630.0,expired
+2026-10-08,Milk 500ml,1,20.0,expired
+2026-10-09,Curd 500ml,2,60.0,expired
+2026-10-09,Bun Pack,2,46.0,expired
+2026-10-11,Curd 500ml,23,690.0,expired
+2026-10-14,Bun Pack,10,230.0,expired
+2026-10-17,Milk 500ml,20,400.0,expired
+2026-10-17,Tomato 1kg,19,570.0,expired
+2026-10-21,Milk 500ml,2,40.0,expired
+2026-10-21,Paneer 200g,3,240.0,expired
+2026-10-23,Milk 500ml,14,280.0,expired
+2026-10-23,Banana 1 dozen,5,225.0,expired
+2026-10-24,Curd 500ml,5,150.0,expired
+2026-10-24,Bread 400g,11,407.0,expired
+2026-10-24,Bun Pack,5,115.0,expired
+2026-10-25,Banana 1 dozen,3,135.0,expired
+2026-10-26,Curd 500ml,2,60.0,expired
+2026-10-28,Bun Pack,1,23.0,expired
+2026-10-28,Banana 1 dozen,3,135.0,expired
+2026-10-30,Banana 1 dozen,5,225.0,expired
+2026-11-02,Bread 400g,5,185.0,expired
+2026-11-04,Bread 400g,3,111.0,expired
+2026-11-05,Milk 500ml,1,20.0,expired
+2026-11-11,Bread 400g,2,74.0,expired
+2026-11-13,Banana 1 dozen,23,1035.0,expired
+2026-11-17,Milk 500ml,5,100.0,expired
+2026-11-17,Bread 400g,7,259.0,expired
+2026-11-19,Milk 500ml,34,680.0,expired
+2026-11-20,Tomato 1kg,1,30.0,expired
+2026-11-20,Banana 1 dozen,3,135.0,expired
+2026-11-22,Milk 500ml,28,560.0,expired
+2026-11-24,Bun Pack,8,184.0,expired
+2026-11-25,Milk 500ml,9,180.0,expired
+2026-11-27,Tomato 1kg,1,30.0,expired
+2026-12-03,Bun Pack,7,161.0,expired
+2026-12-05,Bun Pack,7,161.0,expired
+2026-12-06,Milk 500ml,21,420.0,expired
+2026-12-06,Bread 400g,1,37.0,expired
+2026-12-09,Milk 500ml,11,220.0,expired
+2026-12-10,Bun Pack,2,46.0,expired
+2026-12-12,Milk 500ml,14,280.0,expired
+2026-12-12,Bread 400g,11,407.0,expired
+2026-12-12,Bun Pack,1,23.0,expired
+2026-12-15,Milk 500ml,40,800.0,expired
+2026-12-16,Milk 500ml,5,100.0,expired
+2026-12-18,Milk 500ml,23,460.0,expired
+2026-12-19,Tomato 1kg,24,720.0,expired
+2026-12-24,Bread 400g,15,555.0,expired
